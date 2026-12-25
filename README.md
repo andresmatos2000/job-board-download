@@ -129,7 +129,7 @@ Job Hunt before copying its files.
 | What | Where |
 |---|---|
 | All data (people, profiles, jobs, notes, resumes) | `%APPDATA%\Job Hunt\jobs.db` (with `jobs.db-wal` and `jobs.db-shm` while in use) |
-| Automatic backups made before an import | `%APPDATA%\Job Hunt\jobs-before-import-<time>.db` (newest 3) |
+| Automatic backups made before an import or deleting a person | `%APPDATA%\Job Hunt\jobs-before-import-<time>.db`, `jobs-before-delete-<time>.db` (newest 3 of each) |
 | Log of the current or last session | `%APPDATA%\Job Hunt\server.log`, or menu **File → Open log** |
 | The app | a folder under `%LOCALAPPDATA%\Programs` |
 
@@ -181,7 +181,8 @@ with the user and correct it. **Me** stays in the list; it does no harm.
 
 ### People
 The menu at the top left picks whose job search is shown. Each person has their own profiles, runs, jobs, notes and
-resumes. There are no passwords: anyone using this Windows account can see everyone in the list.
+resumes. To remove someone, pick them and use **Delete (name)…** at the
+bottom left of **Search profiles**. That deletes everything saved for them, so ask first and offer an export; a backup is kept. There are no passwords: anyone using this Windows account can see everyone in the list.
 
 ### Search profiles
 A person can have several, for example one per kind of job. **+ New profile** starts another, **+ From resume** has Claude
