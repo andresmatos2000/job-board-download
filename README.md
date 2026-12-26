@@ -251,7 +251,8 @@ highlighted when overdue. There are no notifications.
 has the focus, `j` `k` `s` `w` `a` `x` `o` and `Esc` still work. Once the user types something in the page (an application
 form, say), the shortcuts pause until another page loads, so a stray key can't trash the job; clicking the job list brings
 them back. Above the page are **Save**, **Will apply**, **Applied** and **Trash**, plus back, forward, reload and **Open in
-my browser ↗**. Some sign-ins (Google's, for example) refuse to work inside apps: use **Open in my browser ↗** for those. For jobs from AI runs the
+my browser ↗**. Sign-in popups, such as "Continue with
+Google", open in their own window, with the website's address in its title. If a site refuses to sign in inside an app, use **Open in my browser ↗**. For jobs from AI runs the
 button is **Apply on company site ↗**.
 
 ### Tracker
